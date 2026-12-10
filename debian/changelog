@@ -1,3 +1,12 @@
+deepin-desktop-theme (1.2.0) unstable; urgency=medium
+
+  * style: normalize SVG icons and add software status icons
+  * fix(origin): update UosAiAssistant icon artwork
+  * fix(nirvana): replace mis-packaged network icons
+  * feat(flow): add and update some icons
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Thu, 10 Dec 2026 16:05:46 +0800
+
 deepin-desktop-theme (1.1.31) unstable; urgency=medium
 
   * feat: add deepin-dde common icons
